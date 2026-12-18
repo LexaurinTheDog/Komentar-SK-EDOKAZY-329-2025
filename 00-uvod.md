@@ -42,4 +42,4 @@ Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a over
 
 ## Licencia a výhrada
 
-Licencia Apache-2.0. Výkladový text © 2026 Vojtěch Říha. Komentár je poskytovaný „tak, ako je", bez záruky správnosti či úplnosti, a nie je právnou radou. Ďalšie komentáre: https://github.com/LexaurinTheDog
+Licencia Apache-2.0. Výkladový text © 2026 Vojtěch Říha. Komentár je poskytovaný „tak, ako je“, bez záruky správnosti či úplnosti, a nie je právnou radou. Ďalšie komentáre: https://github.com/LexaurinTheDog
